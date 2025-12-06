@@ -1,0 +1,5 @@
+{
+  "name": "CardioSync - Heart Rate Analytics",
+  "description": "Advanced heart rate analysis dashboard for Apple Watch and Casio G-Shock DW-H5600 data integration using Gemini AI.",
+  "requestFramePermissions": []
+}
